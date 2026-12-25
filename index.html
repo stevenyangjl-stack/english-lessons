@@ -1409,17 +1409,24 @@ ${note}`;
         msg.textContent = '连接失败：' + e.message;
       }
     }
+    
+    function buildSupabaseHeaders(key, extra = {}) {
+      const headers = Object.assign({ 'apikey': key }, extra);
+      if (key && !key.startsWith('sb_publishable_')) {
+        headers['Authorization'] = 'Bearer ' + key;
+      }
+      return headers;
+    }
+
     async function pushStateToSupabase() {
       const cfg = getCloudCfg();
       if (!cfg.url || !cfg.key) return;
       const res = await fetch(cfg.url + '/rest/v1/ela_user_state', {
         method: 'POST',
-        headers: {
+        headers: buildSupabaseHeaders(cfg.key, {
           'Content-Type': 'application/json',
-          'apikey': cfg.key,
-          'Authorization': 'Bearer ' + cfg.key,
           'Prefer': 'resolution=merge-duplicates'
-        },
+        }),
         body: JSON.stringify({
           user_key: cfg.userKey || 'steven',
           saved_words: state.savedWords,
@@ -1428,7 +1435,7 @@ ${note}`;
           updated_at: new Date().toISOString()
         })
       });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
+      if (!res.ok) { const errTxt = await res.text().catch(()=>''); throw new Error('HTTP ' + res.status + (errTxt ? ' · ' + errTxt.slice(0, 120) : '')); }
     }
     async function pushSubmissionToSupabase(lessonId) {
       const cfg = getCloudCfg();
@@ -1443,11 +1450,9 @@ ${note}`;
       });
       await fetch(cfg.url + '/rest/v1/ela_submissions', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'apikey': cfg.key,
-          'Authorization': 'Bearer ' + cfg.key
-        },
+        headers: buildSupabaseHeaders(cfg.key, {
+          'Content-Type': 'application/json'
+        }),
         body: JSON.stringify({
           user_key: cfg.userKey || 'steven',
           lesson_id: lesson.id,
@@ -1468,9 +1473,9 @@ ${note}`;
       }
       try {
         const res = await fetch(cfg.url + '/rest/v1/ela_user_state?user_key=eq.' + encodeURIComponent(cfg.userKey || 'steven'), {
-          headers: { 'apikey': cfg.key, 'Authorization': 'Bearer ' + cfg.key }
+          headers: buildSupabaseHeaders(cfg.key)
         });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
+        if (!res.ok) { const errTxt = await res.text().catch(()=>''); throw new Error('HTTP ' + res.status + (errTxt ? ' · ' + errTxt.slice(0, 120) : '')); }
         const rows = await res.json();
         if (rows && rows.length > 0) {
           const row = rows[0];
