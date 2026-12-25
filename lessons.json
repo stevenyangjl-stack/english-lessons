@@ -1302,6 +1302,1182 @@
     ]
   },
   {
+    "id": "ela-lesson-008-roman-concrete",
+    "date": "2026-12-16",
+    "category": "历史 · 建筑与材料",
+    "title": "Why Ancient Roman Concrete Still Stands",
+    "cnTitle": "古罗马混凝土为何至今屹立不倒",
+    "source": "参照美国高中英语（ELA）历史与材料科学说明文标准编写的原创精读短文（约300词）",
+    "duration": "8–10 分钟",
+    "paragraphs": [
+      {
+        "en": "Modern reinforced concrete often cracks and crumbles within decades, especially near saltwater. Yet Roman harbors, aqueducts, and the Pantheon's massive dome have endured for roughly two thousand years without steel bars inside.",
+        "zh": "现代钢筋混凝土往往在几十年内就会开裂剥落，尤其是在海水附近。然而，古罗马的港口、高架渡槽以及万神殿巨大的穹顶，在内部没有任何钢筋的情况下却屹立了约两千年。"
+      },
+      {
+        "en": "For years, engineers credited this durability mainly to volcanic ash from the Bay of Naples mixed with lime and seawater. Recent laboratory studies suggest another key factor: ancient builders mixed quicklime into the mortar while hot, leaving behind tiny white mineral pockets called lime clasts.",
+        "zh": "多年来，工程师主要将这种耐久性归功于那不勒斯湾的火山灰与石灰、海水的混合。近期的实验室研究提出了另一个关键因素：古代工匠在高温下将生石灰混入砂浆，留下了被称为“石灰碎屑”的微小白色矿物颗粒。"
+      },
+      {
+        "en": "When rainwater seeps into a hairline crack, it dissolves calcium from those lime clasts. As the water evaporates or reacts with the surrounding ash, new crystals form and gradually seal the gap before structural damage spreads.",
+        "zh": "当雨水渗入发丝般细小的裂缝时，会溶解这些石灰碎屑中的钙。随着水分蒸发或与周围的火山灰发生反应，新的晶体形成并逐渐封住缝隙，从而在结构性损坏扩大前完成修复。"
+      },
+      {
+        "en": "Understanding this self-healing chemistry could help modern builders extend bridge and seawall lifespans while cutting cement emissions.",
+        "zh": "理解这种自愈化学机制，有助于现代建造者在降低水泥碳排放的同时，延长桥梁和海堤的使用寿命。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "endure",
+        "phonetic": "/ɪnˈdʊr/",
+        "pos": "v.",
+        "meaning": "持续、经久不衰、忍受",
+        "collocation": "endure for centuries",
+        "example": "Stone bridges often endure harsh winters better than wooden ones."
+      },
+      {
+        "word": "durability",
+        "phonetic": "/ˌdʊrəˈbɪləti/",
+        "pos": "n.",
+        "meaning": "耐久性、耐用度",
+        "collocation": "test the durability of",
+        "example": "Engineers test the durability of roofing tiles under heavy rain."
+      },
+      {
+        "word": "mortar",
+        "phonetic": "/ˈmɔːrtər/",
+        "pos": "n.",
+        "meaning": "砂浆、灰泥",
+        "collocation": "brick and mortar",
+        "example": "Workers spread fresh mortar between the stone blocks."
+      },
+      {
+        "word": "seep",
+        "phonetic": "/siːp/",
+        "pos": "v.",
+        "meaning": "渗漏、缓缓渗入",
+        "collocation": "seep into cracks",
+        "example": "Cold air can seep through tiny gaps around old windows."
+      },
+      {
+        "word": "dissolve",
+        "phonetic": "/dɪˈzɑːlv/",
+        "pos": "v.",
+        "meaning": "溶解、消散",
+        "collocation": "dissolve in water",
+        "example": "Warm water helps salt dissolve more quickly."
+      },
+      {
+        "word": "evaporate",
+        "phonetic": "/ɪˈvæpəreɪt/",
+        "pos": "v.",
+        "meaning": "蒸发、消逝",
+        "collocation": "evaporate rapidly",
+        "example": "Puddles evaporate quickly once the morning sun appears."
+      },
+      {
+        "word": "seal",
+        "phonetic": "/siːl/",
+        "pos": "v.",
+        "meaning": "封住、封闭",
+        "collocation": "seal a gap / seal the crack",
+        "example": "Caulk can seal narrow openings along bathroom edges."
+      },
+      {
+        "word": "lifespan",
+        "phonetic": "/ˈlaɪfspæn/",
+        "pos": "n.",
+        "meaning": "使用寿命、生命周期",
+        "collocation": "extend the lifespan",
+        "example": "Regular maintenance extends the lifespan of household appliances."
+      }
+    ],
+    "phrases": [
+      {
+        "pattern": "credit A to B",
+        "explanation": "把 A 归功于 B，用于说明成就或现象的主要原因。",
+        "example": "Historians credit the town's growth to its deep natural harbor."
+      },
+      {
+        "pattern": "leave behind + 名词短语",
+        "explanation": "留下、遗留下（痕迹、成分或影响）。",
+        "example": "Heavy storms often leave behind thick layers of silt."
+      },
+      {
+        "pattern": "before + 从句",
+        "explanation": "在……（扩散/恶化）之前，强调及时干预。",
+        "example": "Mechanics inspect brake pads before wear affects safety."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "现在分词短语作结果状语",
+        "quote": "ancient builders mixed quicklime into the mortar while hot, leaving behind tiny white mineral pockets...",
+        "analysis": "leaving behind... 表前文工艺自然产生的结果。"
+      },
+      {
+        "title": "as 引导时间状语从句表同步变化",
+        "quote": "As the water evaporates or reacts with the surrounding ash, new crystals form...",
+        "analysis": "as 在此意为“随着”，衔接水分变化与晶体生成。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main topic of the passage?",
+        "options": [
+          "Why steel bars were banned in ancient Rome.",
+          "How Roman concrete's ingredients and lime clasts give it lasting strength.",
+          "How rainwater destroys modern harbors faster than wind.",
+          "Why volcanic ash is no longer available in Italy."
+        ],
+        "answer": 1,
+        "explanation": "全文解释古罗马混凝土为何能历经两千年而不倒，重点是火山灰与石灰碎屑的自愈机制，故选 B。"
+      },
+      {
+        "question": "What happens when rainwater enters a tiny crack in Roman concrete?",
+        "options": [
+          "It rusts the hidden steel bars inside.",
+          "It washes away all volcanic ash permanently.",
+          "It dissolves calcium from lime clasts, forming crystals that seal the crack.",
+          "It freezes instantly even in summer."
+        ],
+        "answer": 2,
+        "explanation": "第三段指出雨水溶解石灰碎屑中的钙，随后形成新晶体封住裂缝，故选 C。"
+      },
+      {
+        "question": "Why are lime clasts significant to engineers today?",
+        "options": [
+          "They make concrete heavier than solid granite.",
+          "They show how buildings can be constructed without mortar.",
+          "They turn rainwater into drinking water.",
+          "They may inspire self-healing concrete with longer lifespans and lower emissions."
+        ],
+        "answer": 3,
+        "explanation": "第四段说明这种化学机制有助于现代建造者延长寿命并减少水泥排放，故选 D。"
+      },
+      {
+        "question": "Which structure is mentioned as an example of durable Roman concrete?",
+        "options": [
+          "The Pantheon's massive dome.",
+          "The Great Wall's northern watchtowers.",
+          "London's modern suspension bridges.",
+          "New York's early brick warehouses."
+        ],
+        "answer": 0,
+        "explanation": "第一段第二句明确提到万神殿巨大的穹顶，故选 A。"
+      }
+    ]
+  },
+  {
+    "id": "ela-lesson-009-circadian-rhythms",
+    "date": "2026-12-17",
+    "category": "科学 · 睡眠与健康",
+    "title": "How Light Guides Our Internal Body Clock",
+    "cnTitle": "光线如何校准我们的生物钟",
+    "source": "参照美国高中英语（ELA）生命科学说明文标准编写的原创精读短文（约300词）",
+    "duration": "8–10 分钟",
+    "paragraphs": [
+      {
+        "en": "Nearly every cell in the human body follows a roughly twenty-four-hour cycle known as a circadian rhythm. This internal schedule coordinates sleepiness, alertness, body temperature, and even hormone release throughout the day.",
+        "zh": "人体内几乎每一个细胞都遵循着一个大约二十四小时的周期，即昼夜节律。这套内在时刻表全天协调着困意、清醒度、体温，甚至激素的分泌。"
+      },
+      {
+        "en": "The master clock sits deep inside the brain and relies primarily on light signals sent from the eyes. Bright morning sunlight tells the brain to pause melatonin production and raise cortisol levels, making it easier to wake up and concentrate.",
+        "zh": "总生物钟位于大脑深处，主要依赖眼睛传来的光线信号。明亮的晨光会告诉大脑暂停分泌褪黑素并提升皮质醇水平，让人更容易醒来并集中注意力。"
+      },
+      {
+        "en": "In contrast, dim evening lighting cues the brain to prepare for rest. However, bright overhead lamps and close-range smartphone screens emit short-wavelength blue light that can trick the clock into thinking daytime has not ended, delaying sleep onset.",
+        "zh": "相比之下，昏暗的晚间光线会提示大脑准备休息。然而，明亮的顶灯和近距离的智能手机屏幕会发出短波蓝光，可能误导生物钟以为白天尚未结束，从而推迟入睡时间。"
+      },
+      {
+        "en": "Keeping consistent wake times and dimming screens an hour before bed can reinforce this natural rhythm without requiring elaborate routines.",
+        "zh": "保持固定的起床时间并在睡前一小时调暗屏幕，无需繁琐的流程即可强化这一自然节律。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "circadian",
+        "phonetic": "/sɜːrˈkeɪdiən/",
+        "pos": "adj.",
+        "meaning": "昼夜节律的",
+        "collocation": "circadian rhythm",
+        "example": "Shift workers often struggle to stabilize their circadian rhythm."
+      },
+      {
+        "word": "coordinate",
+        "phonetic": "/koʊˈɔːrdɪneɪt/",
+        "pos": "v.",
+        "meaning": "协调、配合",
+        "collocation": "coordinate tasks",
+        "example": "A conductor helps coordinate every section of the orchestra."
+      },
+      {
+        "word": "alertness",
+        "phonetic": "/əˈlɜːrtnəs/",
+        "pos": "n.",
+        "meaning": "清醒度、警觉性",
+        "collocation": "morning alertness",
+        "example": "A brisk walk outdoors can improve afternoon alertness."
+      },
+      {
+        "word": "cue",
+        "phonetic": "/kjuː/",
+        "pos": "v.",
+        "meaning": "提示、向……发出信号",
+        "collocation": "cue the brain",
+        "example": "Soft music can cue children that bedtime is approaching."
+      },
+      {
+        "word": "emit",
+        "phonetic": "/iˈmɪt/",
+        "pos": "v.",
+        "meaning": "发出（光、热、气体）",
+        "collocation": "emit blue light",
+        "example": "Older bulbs emit more heat than LED lamps."
+      },
+      {
+        "word": "onset",
+        "phonetic": "/ˈɑːnset/",
+        "pos": "n.",
+        "meaning": "（睡眠、变化等的）开始、发作",
+        "collocation": "sleep onset",
+        "example": "Late caffeine can delay sleep onset by over an hour."
+      },
+      {
+        "word": "reinforce",
+        "phonetic": "/ˌriːɪnˈfɔːrs/",
+        "pos": "v.",
+        "meaning": "强化、巩固",
+        "collocation": "reinforce a habit",
+        "example": "Daily practice reinforces newly learned vocabulary."
+      },
+      {
+        "word": "elaborate",
+        "phonetic": "/ɪˈlæbərət/",
+        "pos": "adj.",
+        "meaning": "复杂的、精心设计的",
+        "collocation": "elaborate routines",
+        "example": "You do not need an elaborate plan to take a short evening walk."
+      }
+    ],
+    "phrases": [
+      {
+        "pattern": "rely primarily on + 名词",
+        "explanation": "主要依赖……，用于说明系统运作的核心输入。",
+        "example": "Sailors once relied primarily on stars to navigate open seas."
+      },
+      {
+        "pattern": "In contrast, ...",
+        "explanation": "相比之下，置于句首引出与上文相反的情形。",
+        "example": "Morning traffic is dense; in contrast, late evening roads are quiet."
+      },
+      {
+        "pattern": "trick A into doing B",
+        "explanation": "误导/欺骗 A 去以为或做出 B。",
+        "example": "Optical illusions trick the eye into seeing depth on flat paper."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "过去分词短语作后置定语",
+        "quote": "a roughly twenty-four-hour cycle known as a circadian rhythm",
+        "analysis": "known as... 修饰 cycle，相当于 which is known as...。"
+      },
+      {
+        "title": "make it + adj. + to do 形式宾语",
+        "quote": "making it easier to wake up and concentrate",
+        "analysis": "it 作形式宾语，真正的宾语是后面的不定式 to wake up and concentrate。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does bright morning sunlight signal the brain to do?",
+        "options": [
+          "Increase melatonin production immediately.",
+          "Pause melatonin production and raise cortisol levels.",
+          "Lower body temperature for deep sleep.",
+          "Shut down eye light receptors until noon."
+        ],
+        "answer": 1,
+        "explanation": "第二段第二句指出晨光促使大脑暂停褪黑素分泌并提升皮质醇水平，故选 B。"
+      },
+      {
+        "question": "Why can smartphone screens delay sleep onset?",
+        "options": [
+          "They produce loud noises even on silent mode.",
+          "They block oxygen from entering the bedroom.",
+          "They emit blue light that can trick the clock into thinking it is still daytime.",
+          "They lower cortisol levels too quickly."
+        ],
+        "answer": 2,
+        "explanation": "第三段指出屏幕发出的短波蓝光会误导生物钟以为白天尚未结束，故选 C。"
+      },
+      {
+        "question": "Where is the body's master clock located?",
+        "options": [
+          "In the wrist.",
+          "Near the stomach.",
+          "Inside the lungs.",
+          "Deep inside the brain."
+        ],
+        "answer": 3,
+        "explanation": "第二段第一句明确说明总生物钟位于大脑深处，故选 D。"
+      },
+      {
+        "question": "What simple habit is recommended in the final paragraph?",
+        "options": [
+          "Keeping consistent wake times and dimming screens an hour before bed.",
+          "Sleeping only during the afternoon.",
+          "Reading under bright overhead lamps all night.",
+          "Drinking coffee immediately before bedtime."
+        ],
+        "answer": 0,
+        "explanation": "第四段建议保持固定起床时间并在睡前一小时调暗屏幕，故选 A。"
+      }
+    ]
+  },
+  {
+    "id": "ela-lesson-010-urban-trees",
+    "date": "2026-12-18",
+    "category": "社会议题 · 城市生态",
+    "title": "How Street Trees Cool Hot Cities",
+    "cnTitle": "行道树如何给炎热的城市降温",
+    "source": "参照美国高中英语（ELA）环境与城市议题说明文标准编写的原创精读短文（约295词）",
+    "duration": "8–10 分钟",
+    "paragraphs": [
+      {
+        "en": "During summer heat waves, city centers often feel several degrees warmer than nearby rural towns. Asphalt roads, brick walls, and flat roofs absorb sunlight all day and release that stored heat slowly after sunset, creating what scientists call the urban heat island effect.",
+        "zh": "在夏季热浪期间，市中心的气温往往比附近的乡村小镇高出好几度。柏油路面、砖墙和平屋顶整天吸收阳光，并在日落后缓慢释放蓄积的热量，形成了科学家所说的“城市热岛效应”。"
+      },
+      {
+        "en": "One of the most practical defenses is also one of the oldest: planting street trees. Broad canopies shield sidewalks and parked cars from direct solar radiation, noticeably lowering surface temperatures beneath the shade.",
+        "zh": "最实用的应对方法之一，也是最古老的方法之一：种植行道树。宽阔的树冠遮蔽人行道和停放的车辆，避免阳光直射，显著降低树荫下的地表温度。"
+      },
+      {
+        "en": "Trees also cool the air through transpiration, releasing water vapor from their leaves much like natural misting systems. As that moisture evaporates, it draws heat away from the surrounding street.",
+        "zh": "树木还通过蒸腾作用冷却空气，像天然喷雾系统一样从叶片释放水汽。随着水汽蒸发，它会带走周围街道的热量。"
+      },
+      {
+        "en": "Still, expanding urban tree cover takes careful planning. City foresters must select drought-tolerant species and leave enough soil volume underground so roots can thrive without buckling sidewalks.",
+        "zh": "不过，扩大城市树冠覆盖需要周密规划。城市林业工作者必须选择耐旱树种，并在地下留出足够的土壤空间，使树根得以生长而不会顶起人行道。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "canopy",
+        "phonetic": "/ˈkænəpi/",
+        "pos": "n.",
+        "meaning": "树冠、顶棚",
+        "collocation": "broad tree canopies",
+        "example": "A leafy canopy kept the park bench cool at noon."
+      },
+      {
+        "word": "radiation",
+        "phonetic": "/ˌreɪdiˈeɪʃn/",
+        "pos": "n.",
+        "meaning": "辐射",
+        "collocation": "solar radiation",
+        "example": "Window shades reduce incoming solar radiation in July."
+      },
+      {
+        "word": "vapor",
+        "phonetic": "/ˈveɪpər/",
+        "pos": "n.",
+        "meaning": "水汽、蒸气",
+        "collocation": "water vapor",
+        "example": "Boiling water releases visible vapor into the cool kitchen."
+      },
+      {
+        "word": "moisture",
+        "phonetic": "/ˈmɔɪstʃər/",
+        "pos": "n.",
+        "meaning": "水分、湿气",
+        "collocation": "retain moisture",
+        "example": "Mulch helps garden soil hold moisture during dry spells."
+      },
+      {
+        "word": "drought-tolerant",
+        "phonetic": "/ˌdraʊt ˈtɑːlərənt/",
+        "pos": "adj.",
+        "meaning": "耐旱的",
+        "collocation": "drought-tolerant species",
+        "example": "Parks in arid climates rely on drought-tolerant shrubs."
+      },
+      {
+        "word": "volume",
+        "phonetic": "/ˈvɑːljum/",
+        "pos": "n.",
+        "meaning": "体积、容积、容量",
+        "collocation": "soil volume",
+        "example": "Deep planters provide greater soil volume for growing roots."
+      },
+      {
+        "word": "thrive",
+        "phonetic": "/θraɪv/",
+        "pos": "v.",
+        "meaning": "茁壮成长、繁荣",
+        "collocation": "thrive in shade",
+        "example": "Young saplings thrive when watered regularly in spring."
+      },
+      {
+        "word": "buckle",
+        "phonetic": "/ˈbʌkl/",
+        "pos": "v.",
+        "meaning": "翘起、拱起、变形",
+        "collocation": "buckle sidewalks",
+        "example": "Large shallow roots can buckle narrow concrete paths."
+      }
+    ],
+    "phrases": [
+      {
+        "pattern": "what scientists call + 名词",
+        "explanation": "科学家所称的……，用于引出专业术语。",
+        "example": "The rapid shift creates what economists call a supply bottleneck."
+      },
+      {
+        "pattern": "much like + 名词短语",
+        "explanation": "很像……，用形象类比解释科学机制。",
+        "example": "Insulation acts much like a winter coat for a building."
+      },
+      {
+        "pattern": "draw A away from B",
+        "explanation": "将 A 从 B 处带走/抽离。",
+        "example": "Fans draw warm air away from the computer processor."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "so (that) 引导目的状语从句",
+        "quote": "leave enough soil volume underground so roots can thrive without buckling sidewalks",
+        "analysis": "so 在此意为“以便”，后接完整句子说明留足土壤的目的。"
+      },
+      {
+        "title": "without + 动名词作伴随状语",
+        "quote": "without buckling sidewalks",
+        "analysis": "介词 without 后接动名词 buckling，表“而不至于顶起人行道”。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What causes the urban heat island effect?",
+        "options": [
+          "Heavy forest shade blocking winter wind.",
+          "City roads, walls, and roofs absorbing sunlight and releasing heat after sunset.",
+          "Excessive rainfall cooling asphalt too rapidly.",
+          "Underground soil absorbing cold air from rural towns."
+        ],
+        "answer": 1,
+        "explanation": "第一段说明柏油路、砖墙和屋顶吸收阳光并在日落后释放热量形成热岛效应，故选 B。"
+      },
+      {
+        "question": "Besides shading sidewalks, how do trees cool the air?",
+        "options": [
+          "By reflecting heat back into deep soil.",
+          "By blocking rain from hitting concrete.",
+          "By releasing water vapor through transpiration.",
+          "By turning brick walls into metal."
+        ],
+        "answer": 2,
+        "explanation": "第三段说明树木通过蒸腾作用释放水汽带走热量，故选 C。"
+      },
+      {
+        "question": "Why must foresters leave enough soil volume underground?",
+        "options": [
+          "To store rainwater for nearby highways.",
+          "To reduce the number of leaves dropped in autumn.",
+          "To prevent birds from nesting in branches.",
+          "So roots can grow well without buckling sidewalks."
+        ],
+        "answer": 3,
+        "explanation": "第四段末句指出留足土壤空间是为了让根系生长且不顶起人行道，故选 D。"
+      },
+      {
+        "question": "What type of trees should cities choose for dry conditions?",
+        "options": [
+          "Drought-tolerant species.",
+          "Trees that grow only in wetlands.",
+          "Fast-rotting softwood shrubs.",
+          "Plants that require daily misting indoors."
+        ],
+        "answer": 0,
+        "explanation": "第四段指出城市林业工作者需选择耐旱树种，故选 A。"
+      }
+    ]
+  },
+  {
+    "id": "ela-lesson-011-honeybee-waggle",
+    "date": "2026-12-21",
+    "category": "科学 · 动物行为",
+    "title": "How Honeybees Share Maps Through Dancing",
+    "cnTitle": "蜜蜂如何通过跳舞分享地图",
+    "source": "参照美国高中英语（ELA）动物行为学说明文标准编写的原创精读短文（约295词）",
+    "duration": "8–10 分钟",
+    "paragraphs": [
+      {
+        "en": "When a foraging honeybee discovers a rich patch of flowers, it flies back to the hive with nectar and pollen—and an exact set of directions. Inside the dark hive, the bee performs a figure-eight movement known as the waggle dance.",
+        "zh": "当一只觅食蜜蜂发现一片丰富的花丛时，它会带着花蜜、花粉——以及一套精准的路线指引——飞回蜂巢。在黑暗的蜂巢内，这只蜜蜂会跳起一种名为“摇摆舞”的8字形舞步。"
+      },
+      {
+        "en": "During the straight middle run of the figure eight, the bee vibrates its body rapidly. The angle of that run relative to straight up indicates the direction of the flowers compared with the sun's position in the sky.",
+        "zh": "在8字形中间的直线跑动段，蜜蜂会快速振动身体。该直线的角度相对于垂直向上的方向，指示了花丛相对于天空中太阳位置的方位。"
+      },
+      {
+        "en": "Distance is encoded in timing: a longer waggle run means the nectar source lies farther away. Even as the sun moves across the sky, bees adjust the dance angle automatically so hivemates still reach the right meadow.",
+        "zh": "距离则编码在时间里：摇摆跑动的时间越长，说明蜜源距离越远。即使太阳在天空中移动，蜜蜂也会自动调整舞蹈角度，以便同伴仍能准确抵达那片草地。"
+      },
+      {
+        "en": "By translating outdoor geography into tiny indoor movements, honeybee colonies coordinate thousands of workers without a single spoken word.",
+        "zh": "通过将室外的地理信息转化为微小的室内动作，蜂群无需一言一语就能协调成千上万只工蜂。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "foraging",
+        "phonetic": "/ˈfɔːrɪdʒɪŋ/",
+        "pos": "adj.",
+        "meaning": "觅食的",
+        "collocation": "foraging honeybee",
+        "example": "Foraging birds spend hours searching beneath autumn leaves."
+      },
+      {
+        "word": "nectar",
+        "phonetic": "/ˈnektər/",
+        "pos": "n.",
+        "meaning": "花蜜",
+        "collocation": "rich nectar source",
+        "example": "Butterflies feed on sweet nectar from garden blossoms."
+      },
+      {
+        "word": "vibrate",
+        "phonetic": "/ˈvaɪbreɪt/",
+        "pos": "v.",
+        "meaning": "振动、颤动",
+        "collocation": "vibrate rapidly",
+        "example": "The phone began to vibrate softly on the wooden desk."
+      },
+      {
+        "word": "indicate",
+        "phonetic": "/ˈɪndɪkeɪt/",
+        "pos": "v.",
+        "meaning": "指示、表明",
+        "collocation": "indicate direction",
+        "example": "Road signs indicate the distance to the next highway exit."
+      },
+      {
+        "word": "encode",
+        "phonetic": "/ɪnˈkoʊd/",
+        "pos": "v.",
+        "meaning": "编码、将信息转化为信号",
+        "collocation": "encode distance",
+        "example": "Digital sensors encode sound waves into electrical pulses."
+      },
+      {
+        "word": "adjust",
+        "phonetic": "/əˈdʒʌst/",
+        "pos": "v.",
+        "meaning": "调整、校准",
+        "collocation": "adjust the angle",
+        "example": "Drivers adjust their mirrors before merging onto the road."
+      },
+      {
+        "word": "meadow",
+        "phonetic": "/ˈmedoʊ/",
+        "pos": "n.",
+        "meaning": "草地、牧场",
+        "collocation": "sunny meadow",
+        "example": "Wildflowers covered the quiet mountain meadow in June."
+      },
+      {
+        "word": "translate",
+        "phonetic": "/trænsˈleɪt/",
+        "pos": "v.",
+        "meaning": "转化、翻译",
+        "collocation": "translate A into B",
+        "example": "Good maps translate complex terrain into readable symbols."
+      }
+    ],
+    "phrases": [
+      {
+        "pattern": "relative to + 名词",
+        "explanation": "相对于……而言，用于说明角度、位置或数值的参照物。",
+        "example": "Prices remain affordable relative to nearby districts."
+      },
+      {
+        "pattern": "compared with + 名词",
+        "explanation": "与……相比。",
+        "example": "This winter feels mild compared with last year."
+      },
+      {
+        "pattern": "without a single + 名词",
+        "explanation": "连一个……也没有，强调极致状态。",
+        "example": "They assembled the desk without a single missing screw."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "被动语态表信息编码",
+        "quote": "Distance is encoded in timing",
+        "analysis": "一般现在时被动语态客观描述自然规律。"
+      },
+      {
+        "title": "even as 引导让步时间状语从句",
+        "quote": "Even as the sun moves across the sky, bees adjust the dance angle automatically",
+        "analysis": "even as 意为“即使在……的时候”，凸显动态适应能力。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does a honeybee communicate with its waggle dance?",
+        "options": [
+          "How many queens live inside the hive.",
+          "The direction and distance of a rich flower patch.",
+          "The temperature outside during winter.",
+          "Which bees should guard the entrance."
+        ],
+        "answer": 1,
+        "explanation": "全文说明摇摆舞用于传递花丛的方向和距离，故选 B。"
+      },
+      {
+        "question": "What does a longer straight waggle run mean?",
+        "options": [
+          "The hive is running out of wax.",
+          "The flowers have already wilted.",
+          "The nectar source is farther away.",
+          "The sun has set behind the hills."
+        ],
+        "answer": 2,
+        "explanation": "第三段第一句指出摇摆跑动时间越长说明蜜源越远，故选 C。"
+      },
+      {
+        "question": "What do bees use as a reference point for direction?",
+        "options": [
+          "Nearby river currents.",
+          "Tall wooden fences.",
+          "Passing clouds.",
+          "The sun's position in the sky."
+        ],
+        "answer": 3,
+        "explanation": "第二段指出直线跑动角度是相对于天空中的太阳位置，故选 D。"
+      },
+      {
+        "question": "How do bees keep directions accurate later in the day?",
+        "options": [
+          "They adjust the dance angle automatically as the sun moves.",
+          "They stop dancing completely after noon.",
+          "They fly only inside dark tunnels.",
+          "They wait for human beekeepers to move the hive."
+        ],
+        "answer": 0,
+        "explanation": "第三段第二句指出随着太阳移动，蜜蜂会自动调整舞蹈角度，故选 A。"
+      }
+    ]
+  },
+  {
+    "id": "ela-lesson-012-public-ferries",
+    "date": "2026-12-22",
+    "category": "社会议题 · 城市交通",
+    "title": "Why Waterfront Cities Are Bringing Back Ferries",
+    "cnTitle": "滨水城市为何重新启用渡轮",
+    "source": "参照美国高中英语（ELA）城市交通与政策说明文标准编写的原创精读短文（约290词）",
+    "duration": "8–10 分钟",
+    "paragraphs": [
+      {
+        "en": "For decades, bridges and subways overshadowed passenger ferries in most major port cities. Yet growing traffic congestion and rising infrastructure costs have prompted planners to look back toward the water.",
+        "zh": "几十年来，在大多数主要港口城市，桥梁和地铁的风头盖过了客运渡轮。然而，日益严重的交通拥堵和不断攀升的基础设施成本，促使规划师重新把目光投向水面。"
+      },
+      {
+        "en": "Unlike rail lines that require digging deep tunnels or buying expensive land, ferry routes use waterways that already exist. Building a modest floating dock usually costs far less—and takes far less time—than constructing a new bridge.",
+        "zh": "与需要开挖深层隧道或购买昂贵土地的铁路线不同，渡轮航线利用的是已经存在的水道。建造一座简单的浮动码头，通常比修建一座新桥梁成本低得多，耗时也短得多。"
+      },
+      {
+        "en": "Electric ferries are also making water transit quieter and cleaner. By charging rapidly while passengers board and disembark, modern vessels cut diesel exhaust along busy shorelines.",
+        "zh": "电动渡轮也让水上交通变得更安静、更清洁。通过在乘客上下船期间快速充电，现代船只削减了繁忙海岸线沿岸的柴油废气排放。"
+      },
+      {
+        "en": "Of course, heavy fog and high winds can still interrupt schedules, so ferries work best as reliable partners to trains and buses rather than full replacements.",
+        "zh": "当然，浓雾和大风仍可能中断班次，因此渡轮最适合作为地铁和公交的可靠搭档，而非完全替代它们。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "overshadow",
+        "phonetic": "/ˌoʊvərˈʃædoʊ/",
+        "pos": "v.",
+        "meaning": "使相形见绌、盖过风头",
+        "collocation": "overshadow earlier methods",
+        "example": "Digital cameras quickly overshadowed traditional film sales."
+      },
+      {
+        "word": "congestion",
+        "phonetic": "/kənˈdʒestʃən/",
+        "pos": "n.",
+        "meaning": "拥堵、阻塞",
+        "collocation": "traffic congestion",
+        "example": "Dedicated bus lanes help ease morning congestion."
+      },
+      {
+        "word": "prompt",
+        "phonetic": "/prɑːmpt/",
+        "pos": "v.",
+        "meaning": "促使、引发",
+        "collocation": "prompt planners to act",
+        "example": "Higher fuel prices prompted commuters to share rides."
+      },
+      {
+        "word": "modest",
+        "phonetic": "/ˈmɑːdɪst/",
+        "pos": "adj.",
+        "meaning": "规模不大的、适度的",
+        "collocation": "a modest floating dock",
+        "example": "The neighborhood started with a modest weekend book swap."
+      },
+      {
+        "word": "vessel",
+        "phonetic": "/ˈvesl/",
+        "pos": "n.",
+        "meaning": "船只、舰艇",
+        "collocation": "modern electric vessels",
+        "example": "The harbor welcomes cargo vessels from across the region."
+      },
+      {
+        "word": "disembark",
+        "phonetic": "/ˌdɪsɪmˈbɑːrk/",
+        "pos": "v.",
+        "meaning": "下船、下飞机",
+        "collocation": "board and disembark",
+        "example": "Passengers disembark through the forward gate once docked."
+      },
+      {
+        "word": "interrupt",
+        "phonetic": "/ˌɪntəˈrʌpt/",
+        "pos": "v.",
+        "meaning": "中断、打断",
+        "collocation": "interrupt schedules",
+        "example": "Sudden snowstorms can interrupt regional train schedules."
+      },
+      {
+        "word": "replacement",
+        "phonetic": "/rɪˈpleɪsmənt/",
+        "pos": "n.",
+        "meaning": "替代品、取代",
+        "collocation": "a full replacement",
+        "example": "E-books serve as a convenient option rather than a full replacement for print."
+      }
+    ],
+    "phrases": [
+      {
+        "pattern": "look back toward + 名词",
+        "explanation": "重新把目光投向（过去曾被忽视的资源或做法）。",
+        "example": "Architects often look back toward natural ventilation designs."
+      },
+      {
+        "pattern": "Unlike A that..., B...",
+        "explanation": "与……的 A 不同，B……，句首鲜明对比。",
+        "example": "Unlike heavy trucks that wear down asphalt, light bicycles cause minimal damage."
+      },
+      {
+        "pattern": "work best as A rather than B",
+        "explanation": "最适合充当 A 而非 B，表述审慎平衡。",
+        "example": "Short videos work best as previews rather than deep lessons."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "动名词短语作主语比较",
+        "quote": "Building a modest floating dock usually costs far less—and takes far less time—than constructing a new bridge.",
+        "analysis": "Building... 与 constructing... 形成动名词平行比较。"
+      },
+      {
+        "title": "by + 动名词作方式状语",
+        "quote": "By charging rapidly while passengers board and disembark, modern vessels cut diesel exhaust...",
+        "analysis": "说明现代船只减排的具体操作方式。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why are some waterfront cities reconsidering passenger ferries?",
+        "options": [
+          "Because all subways are closing permanently.",
+          "Because traffic congestion and infrastructure costs have increased.",
+          "Because floating docks can only be built inland.",
+          "Because bridges no longer carry buses."
+        ],
+        "answer": 1,
+        "explanation": "第一段说明交通拥堵和基建成本上升促使规划师重新关注渡轮，故选 B。"
+      },
+      {
+        "question": "What cost advantage do ferries have over rail lines?",
+        "options": [
+          "They require buying expensive downtown land.",
+          "They need deep underground tunnels.",
+          "They use existing waterways and modest docks.",
+          "They avoid all maintenance budgets."
+        ],
+        "answer": 2,
+        "explanation": "第二段指出渡轮利用既有水道，建浮动码头成本远低于建桥修隧道，故选 C。"
+      },
+      {
+        "question": "How do modern electric ferries reduce pollution along shorelines?",
+        "options": [
+          "By burning cleaner coal inside tunnels.",
+          "By sailing only during heavy fog.",
+          "By stopping passenger boarding completely.",
+          "By charging quickly at docks and cutting diesel exhaust."
+        ],
+        "answer": 3,
+        "explanation": "第三段指出电动渡轮靠岸快速充电以削减柴油废气，故选 D。"
+      },
+      {
+        "question": "Why can ferries not fully replace trains and buses?",
+        "options": [
+          "Weather like heavy fog and high winds can interrupt ferry schedules.",
+          "Passengers dislike riding on water during sunny days.",
+          "Electric batteries work only in winter.",
+          "Ferries are unable to dock near cities."
+        ],
+        "answer": 0,
+        "explanation": "第四段指出浓雾和大风会中断渡轮班次，故选 A。"
+      }
+    ]
+  },
+  {
+    "id": "ela-lesson-013-paper-folding",
+    "date": "2026-12-23",
+    "category": "说明文 · 数学与工程",
+    "title": "How Origami Shapes Space Engineering",
+    "cnTitle": "折纸几何如何启发航天工程",
+    "source": "参照美国高中英语（ELA）跨学科科技说明文标准编写的原创精读短文（约290词）",
+    "duration": "8–10 分钟",
+    "paragraphs": [
+      {
+        "en": "Origami is often admired as a delicate paper craft, yet its underlying geometry solves stubborn engineering puzzles. Spacecraft, for instance, must fit inside narrow rocket nose cones while carrying wide solar panels or large telescope mirrors.",
+        "zh": "折纸常被当作一门精巧的手工艺术，但其背后的几何学却能解决棘手的工程难题。例如，航天器必须装进狭窄的火箭整流罩内，同时又需要携带宽大的太阳能电池板或巨型望远镜镜面。"
+      },
+      {
+        "en": "Using crease patterns borrowed from flat folding, engineers pack broad surfaces tightly for launch. Once in orbit, a single pulling motion unfolds the entire array smoothly without tangling hinges.",
+        "zh": "借助源自平面折叠的折痕图案，工程师在发射前将宽阔的表面紧凑收拢。一旦进入轨道，只需一次牵拉动作就能让整套阵列平稳展开，避免铰链卡滞。"
+      },
+      {
+        "en": "The same principles reach far beyond space. Medical researchers design tiny folded stents that slide safely through blood vessels before expanding into supportive tubes.",
+        "zh": "同样的原理远不止应用于太空。医学研究人员设计出微小的折叠支架，使其安全穿过血管后再展开成支撑管。"
+      },
+      {
+        "en": "By treating folds as movable structures rather than decorative lines, scientists turn fragile sheets into strong, compact tools.",
+        "zh": "通过把折痕视为可移动的结构而非装饰线条，科学家将脆弱的薄片变成了坚固而紧凑的工具。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "delicate",
+        "phonetic": "/ˈdelɪkət/",
+        "pos": "adj.",
+        "meaning": "精巧的、精致的、易碎的",
+        "collocation": "a delicate craft",
+        "example": "Watchmakers assemble delicate gears with steady hands."
+      },
+      {
+        "word": "underlying",
+        "phonetic": "/ˌʌndərˈlaɪɪŋ/",
+        "pos": "adj.",
+        "meaning": "底层的、潜在的、根本的",
+        "collocation": "underlying geometry",
+        "example": "Understanding the underlying rule makes math formulas easier to remember."
+      },
+      {
+        "word": "stubborn",
+        "phonetic": "/ˈstʌbərn/",
+        "pos": "adj.",
+        "meaning": "棘手的、难以解决的、固执的",
+        "collocation": "stubborn puzzles",
+        "example": "Engineers solved a stubborn leak near the water pump."
+      },
+      {
+        "word": "crease",
+        "phonetic": "/kriːs/",
+        "pos": "n.",
+        "meaning": "折痕、褶皱",
+        "collocation": "crease patterns",
+        "example": "Smooth out the paper crease before scanning the page."
+      },
+      {
+        "word": "array",
+        "phonetic": "/əˈreɪ/",
+        "pos": "n.",
+        "meaning": "阵列、一组排列有序的装置",
+        "collocation": "solar array",
+        "example": "A wide solar array powers the remote weather station."
+      },
+      {
+        "word": "tangle",
+        "phonetic": "/ˈtæŋɡl/",
+        "pos": "v.",
+        "meaning": "缠结、纠缠卡住",
+        "collocation": "without tangling",
+        "example": "Coiled cables fit neatly in a bag without tangling."
+      },
+      {
+        "word": "expand",
+        "phonetic": "/ɪkˈspænd/",
+        "pos": "v.",
+        "meaning": "展开、膨胀、扩大",
+        "collocation": "expand into",
+        "example": "The umbrella expands quickly with a single press."
+      },
+      {
+        "word": "compact",
+        "phonetic": "/kəmˈpækt/",
+        "pos": "adj.",
+        "meaning": "紧凑的、小巧省空间的",
+        "collocation": "compact tools",
+        "example": "Travelers prefer compact folding chairs for camping trips."
+      }
+    ],
+    "phrases": [
+      {
+        "pattern": "borrowed from + 名词",
+        "explanation": "借鉴自……的，常作过去分词后置定语。",
+        "example": "The bridge uses arches borrowed from classic masonry designs."
+      },
+      {
+        "pattern": "reach far beyond + 名词",
+        "explanation": "影响/应用范围远不止于……。",
+        "example": "Good typography reaches far beyond books into daily signage."
+      },
+      {
+        "pattern": "treat A as B rather than C",
+        "explanation": "把 A 视作 B 而非 C。",
+        "example": "Designers treat corridors as social spaces rather than bare passages."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "while + 动名词作伴随状语",
+        "quote": "must fit inside narrow rocket nose cones while carrying wide solar panels",
+        "analysis": "主语一致时省略主语与 be 动词，句式更紧凑。"
+      },
+      {
+        "title": "省略式时间状语 Once in orbit",
+        "quote": "Once in orbit, a single pulling motion unfolds the entire array...",
+        "analysis": "完整形式为 Once it is in orbit，省略了 it is。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why do spacecraft designers study origami?",
+        "options": [
+          "To decorate rocket exteriors with paper art.",
+          "To pack wide panels or mirrors into narrow rockets and unfold them smoothly.",
+          "To replace solar arrays with cardboard.",
+          "To make rockets heavier for landing."
+        ],
+        "answer": 1,
+        "explanation": "第一、二段指出航天器需要把宽大电池板或镜面紧凑塞进狭窄整流罩并在轨道平稳展开，故选 B。"
+      },
+      {
+        "question": "How is a folded solar array opened in orbit?",
+        "options": [
+          "By cutting every hinge manually.",
+          "By melting the metal seams with lasers.",
+          "By a single pulling motion using flat-folding crease patterns.",
+          "By inflating balloons with seawater."
+        ],
+        "answer": 2,
+        "explanation": "第二段第二句指出只需一次牵拉动作即可平稳展开整套阵列，故选 C。"
+      },
+      {
+        "question": "What non-space application is mentioned in the passage?",
+        "options": [
+          "Printing thicker newspaper pages.",
+          "Building taller brick chimneys.",
+          "Painting traffic lanes brighter.",
+          "Tiny folded medical stents that expand inside blood vessels."
+        ],
+        "answer": 3,
+        "explanation": "第三段明确提到医学折叠支架，故选 D。"
+      },
+      {
+        "question": "How do scientists view folds in these designs?",
+        "options": [
+          "As movable structures that create strong, compact tools.",
+          "As decorative marks with no practical role.",
+          "As manufacturing errors to be ironed out.",
+          "As fragile edges used only once in labs."
+        ],
+        "answer": 0,
+        "explanation": "第四段指出科学家把折痕视为可移动结构而非装饰线条，故选 A。"
+      }
+    ]
+  },
+  {
+    "id": "ela-lesson-014-alpine-seed-vaults",
+    "date": "2026-12-24",
+    "category": "科学 · 农业与保护",
+    "title": "Inside the Frozen Backup for World Crops",
+    "cnTitle": "世界农作物的冰冻备份库",
+    "source": "参照美国高中英语（ELA）自然科学与全球农业说明文标准编写的原创精读短文（约290词）",
+    "duration": "8–10 分钟",
+    "paragraphs": [
+      {
+        "en": "High above the Arctic Circle on a remote Norwegian island sits a vault carved deep into frozen sandstone. Rather than holding gold or paintings, the Svalbard Global Seed Vault stores over a million backup samples of crop seeds from around the world.",
+        "zh": "在北极圈以北的一座偏远挪威岛屿上，一座深凿于冰冻砂岩中的地窖静静矗立。斯瓦尔巴全球种子库存放的不是黄金或名画，而是来自世界各地超过一百万份农作物种子备份样本。"
+      },
+      {
+        "en": "By sealing dried seeds inside foil packets and keeping the chambers at minus eighteen degrees Celsius, technicians slow biological aging dramatically. Even if power systems fail, the surrounding permafrost keeps the interior cold for an extended period.",
+        "zh": "通过将干燥的种子密封在箔袋内并将库房维持在零下十八摄氏度，技术人员大幅延缓了种子的生物老化。即使电力系统发生故障，周围的永久冻土也能让内部在很长时间内保持低温。"
+      },
+      {
+        "en": "Regional gene banks withdraw seeds when droughts, floods, or conflicts destroy local collections. Maintaining diverse varieties helps farmers breed crops that resist new pests or hotter growing seasons.",
+        "zh": "当干旱、洪水或冲突摧毁当地收藏时，地区基因库会从这里提取备份种子。保存多样化的品种有助于农民培育出能够抵御新病虫害或更炎热生长季的作物。"
+      },
+      {
+        "en": "In an uncertain climate, a quiet chamber inside a frozen mountain serves as practical insurance for global food security.",
+        "zh": "在气候多变的背景下，冰山内部一间安静的库房为全球粮食安全充当了切实的保险。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "remote",
+        "phonetic": "/rɪˈmoʊt/",
+        "pos": "adj.",
+        "meaning": "偏远的、遥远的",
+        "collocation": "a remote island",
+        "example": "Researchers traveled to a remote mountain valley to collect moss samples."
+      },
+      {
+        "word": "vault",
+        "phonetic": "/vɔːlt/",
+        "pos": "n.",
+        "meaning": "地窖、保险库",
+        "collocation": "seed vault",
+        "example": "Museums store fragile textiles inside a climate-controlled vault."
+      },
+      {
+        "word": "permafrost",
+        "phonetic": "/ˈpɜːrməfrɔːst/",
+        "pos": "n.",
+        "meaning": "永久冻土",
+        "collocation": "surrounding permafrost",
+        "example": "Thick permafrost helps keep northern tunnels naturally chilled."
+      },
+      {
+        "word": "extended",
+        "phonetic": "/ɪkˈstendɪd/",
+        "pos": "adj.",
+        "meaning": "延长的、较长期的",
+        "collocation": "an extended period",
+        "example": "Batteries keep emergency lamps lit for an extended period."
+      },
+      {
+        "word": "withdraw",
+        "phonetic": "/wɪðˈdrɔː/",
+        "pos": "v.",
+        "meaning": "提取、取回、撤回",
+        "collocation": "withdraw seeds",
+        "example": "Libraries can withdraw backup prints from storage when needed."
+      },
+      {
+        "word": "diverse",
+        "phonetic": "/daɪˈvɜːrs/",
+        "pos": "adj.",
+        "meaning": "多样的、多元的",
+        "collocation": "diverse varieties",
+        "example": "Farmers plant diverse varieties to lower the risk of crop failure."
+      },
+      {
+        "word": "resist",
+        "phonetic": "/rɪˈzɪst/",
+        "pos": "v.",
+        "meaning": "抵御、抵抗",
+        "collocation": "resist new pests",
+        "example": "Hardier grains resist sudden autumn frosts better."
+      },
+      {
+        "word": "security",
+        "phonetic": "/sɪˈkjʊrəti/",
+        "pos": "n.",
+        "meaning": "安全、保障",
+        "collocation": "food security",
+        "example": "Clean irrigation strengthens regional food security."
+      }
+    ],
+    "phrases": [
+      {
+        "pattern": "Rather than holding A, B stores C",
+        "explanation": "对比常规用途与实际功能，开篇制造反差。",
+        "example": "Rather than storing fuel, the old tank now holds rainwater."
+      },
+      {
+        "pattern": "Even if + 从句",
+        "explanation": "即使……，表达极端条件下的保障能力。",
+        "example": "Even if Wi-Fi drops, local notes remain saved on your device."
+      },
+      {
+        "pattern": "serve as + 名词",
+        "explanation": "充当、作为……。",
+        "example": "Public parks serve as cooling spaces during summer peaks."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "地点状语置于句首的全部倒装",
+        "quote": "High above the Arctic Circle on a remote Norwegian island sits a vault carved deep into frozen sandstone.",
+        "analysis": "地点状语提前，动词 sits 与主语 a vault 倒装；carved... 为过去分词短语作后置定语。"
+      },
+      {
+        "title": "by + 动名词与 and 并列",
+        "quote": "By sealing dried seeds inside foil packets and keeping the chambers at minus eighteen degrees Celsius...",
+        "analysis": "sealing 与 keeping 并列作介词 by 的宾语。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is stored inside the Svalbard Global Seed Vault?",
+        "options": [
+          "Gold bars and historic paintings.",
+          "Backup samples of crop seeds from around the world.",
+          "Frozen ocean fish for northern towns.",
+          "Solar panels for Arctic satellites."
+        ],
+        "answer": 1,
+        "explanation": "第一段第二句明确指出存放的是来自全球的农作物种子备份样本，故选 B。"
+      },
+      {
+        "question": "What keeps the vault cold even if power fails?",
+        "options": [
+          "Open doors facing the summer wind.",
+          "Thick sheets of wooden paneling.",
+          "The surrounding permafrost.",
+          "Water sprayed from nearby rivers."
+        ],
+        "answer": 2,
+        "explanation": "第二段第二句说明周围永久冻土可在断电时保持低温，故选 C。"
+      },
+      {
+        "question": "Why is saving diverse crop varieties useful for farmers?",
+        "options": [
+          "It eliminates the need for rain or sunlight.",
+          "It turns wild forests into parking lots.",
+          "It stops seeds from ever drying out.",
+          "It helps breed crops that resist new pests or hotter seasons."
+        ],
+        "answer": 3,
+        "explanation": "第三段末句指出多样化品种有助于培育抵御新病虫害或更炎热生长季的作物，故选 D。"
+      },
+      {
+        "question": "When do regional gene banks withdraw seeds from the vault?",
+        "options": [
+          "When droughts, floods, or conflicts destroy local collections.",
+          "Every Monday during morning rehearsals.",
+          "Whenever rocket nose cones are launched.",
+          "Only during calm autumn evenings."
+        ],
+        "answer": 0,
+        "explanation": "第三段第一句说明在干旱、洪水或冲突摧毁当地收藏时提取备份种子，故选 A。"
+      }
+    ]
+  },
+  {
     "id": "ela-lesson-015-streetlights-cities",
     "date": "2026-12-25",
     "category": "历史 · 城市与照明",
