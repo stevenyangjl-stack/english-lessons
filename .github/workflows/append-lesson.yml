@@ -1,0 +1,64 @@
+name: Append Inbox Lessons
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "inbox/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge-lessons:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Merge inbox JSON into lessons.json
+        run: |
+          python3 - <<'EOF'
+          import glob, json, os, sys
+
+          if not os.path.exists("lessons.json"):
+              print("lessons.json not found, creating empty list.")
+              lessons = []
+          else:
+              with open("lessons.json", "r", encoding="utf-8") as f:
+                  lessons = json.load(f)
+
+          by_id = {item["id"]: item for item in lessons if isinstance(item, dict) and "id" in item}
+          files = sorted(glob.glob("inbox/*.json"))
+          if not files:
+              print("No inbox JSON files found.")
+              sys.exit(0)
+
+          merged_count = 0
+          for path in files:
+              with open(path, "r", encoding="utf-8") as f:
+                  data = json.load(f)
+              items = data if isinstance(data, list) else [data]
+              for item in items:
+                  if isinstance(item, dict) and "id" in item and "title" in item and "paragraphs" in item:
+                      by_id[item["id"]] = item
+                      merged_count += 1
+                  else:
+                      print(f"Skipping invalid item in {path}")
+              os.remove(path)
+
+          merged = sorted(by_id.values(), key=lambda x: x["id"])
+          with open("lessons.json", "w", encoding="utf-8") as f:
+              json.dump(merged, f, ensure_ascii=False, indent=2)
+
+          print(f"Merged {merged_count} lesson(s). Total lessons: {len(merged)}")
+          EOF
+
+      - name: Commit updated lessons.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lessons.json inbox
+          git diff --cached --quiet || git commit -m "chore: merge inbox lessons into lessons.json"
+          git push
