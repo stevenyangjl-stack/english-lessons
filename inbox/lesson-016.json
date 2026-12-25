@@ -1,0 +1,186 @@
+{
+  "id": "ela-lesson-016-urban-soundscapes",
+  "date": "2026-12-26",
+  "category": "社会议题 · 城市与声景",
+  "title": "Designing Quieter Cities Without Losing Life",
+  "cnTitle": "如何在不失去活力的前提下设计更安静的城市",
+  "source": "参照美国高中英语（ELA）城市设计与公共政策说明文标准编写的原创精读短文（约315词）",
+  "duration": "8–10 分钟",
+  "paragraphs": [
+    {
+      "en": "For decades, city planners treated urban noise mostly as an unavoidable byproduct of density, measuring sound only in decibels. Yet public-health researchers now distinguish between unwanted racket and healthy soundscapes, noting that a lively café terrace feels very different from a highway overpass.",
+      "zh": "几十年来，城市规划师大多把城市噪音视为人口密度的副产品，只用分贝来衡量声音。然而，公共卫生研究者如今区分了令人厌烦的喧嚣与健康的声景，指出热闹的咖啡馆露台与高架桥下的感受截然不同。"
+    },
+    {
+      "en": "In many districts, traffic accounts for the sharpest complaints. Engine idling, tire roar on worn asphalt, and frequent horns disrupt sleep and make outdoor conversation exhausting. Where cities replace rough pavement with quieter surfaces, slow delivery vans on residential streets, and create car-free courtyards, background stress drops noticeably.",
+      "zh": "在许多街区，交通是引发投诉最尖锐的来源。车辆怠速、磨损柏油路上的胎噪以及频繁鸣笛会打断睡眠，也让户外交谈变得费力。当城市把粗糙路面换成更安静的铺装、限制住宅街区的货车车速并开辟无车庭院时，背景压力会明显下降。"
+    },
+    {
+      "en": "Still, silence alone does not make a neighborhood inviting. An empty plaza after dusk can feel eerie rather than restful. Acoustic designers therefore aim to mask harsh drones with soft, familiar cues—wind through mature trees, water from a low fountain, or distant footsteps—giving residents a sense of shelter.",
+      "zh": "不过，单纯的寂静并不会让街区变得宜人。黄昏后空荡荡的广场往往让人觉得阴森而非放松。因此，声学设计师力求用柔和、熟悉的声音去掩盖刺耳的低频轰鸣——比如成年树木间的风声、低矮喷泉的水声或远处的脚步声——从而给居民带来庇护感。"
+    },
+    {
+      "en": "Effective sound policy is less about muting a city than curating its proportions, keeping transit efficient while preserving room for human scale.",
+      "zh": "有效的声环境政策与其说是把城市调成静音，不如说是调配它的比例，在保持交通效率的同时为人的尺度留出余地。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "byproduct",
+      "phonetic": "/ˈbaɪˌprɑːdʌkt/",
+      "pos": "n.",
+      "meaning": "副产品、附带结果",
+      "collocation": "an unavoidable byproduct",
+      "example": "Traffic delays are often a byproduct of poorly timed construction."
+    },
+    {
+      "word": "distinguish",
+      "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+      "pos": "v.",
+      "meaning": "区分、辨别",
+      "collocation": "distinguish between A and B",
+      "example": "Experienced listeners can distinguish subtle shifts in tone."
+    },
+    {
+      "word": "racket",
+      "phonetic": "/ˈrækɪt/",
+      "pos": "n.",
+      "meaning": "吵闹声、喧嚣",
+      "collocation": "unwanted racket",
+      "example": "Early-morning deliveries created a racket outside the apartment."
+    },
+    {
+      "word": "idling",
+      "phonetic": "/ˈaɪdlɪŋ/",
+      "pos": "n.",
+      "meaning": "（发动机）怠速运转",
+      "collocation": "engine idling",
+      "example": "Cutting unnecessary idling outside schools lowers both noise and fumes."
+    },
+    {
+      "word": "eerie",
+      "phonetic": "/ˈɪri/",
+      "pos": "adj.",
+      "meaning": "怪异的、令人发毛的、寂寥阴森的",
+      "collocation": "feel eerie",
+      "example": "The station felt eerie during the midnight power outage."
+    },
+    {
+      "word": "drone",
+      "phonetic": "/droʊn/",
+      "pos": "n.",
+      "meaning": "低沉持续的嗡嗡声、轰鸣声",
+      "collocation": "harsh drones",
+      "example": "A steady drone from the ventilation unit filled the hallway."
+    },
+    {
+      "word": "cue",
+      "phonetic": "/kjuː/",
+      "pos": "n.",
+      "meaning": "提示、信号、线索",
+      "collocation": "familiar cues",
+      "example": "Warm lamps act as visual cues that evening has begun."
+    },
+    {
+      "word": "mute",
+      "phonetic": "/mjuːt/",
+      "pos": "v.",
+      "meaning": "使静音、减弱、柔和化",
+      "collocation": "mute a city",
+      "example": "Heavy drapes helped mute echoes inside the rehearsal room."
+    },
+    {
+      "word": "curate",
+      "phonetic": "/ˈkjʊreɪt/",
+      "pos": "v.",
+      "meaning": "精心策划、筛选组合",
+      "collocation": "curate proportions",
+      "example": "Editors curate essays so each issue balances depth and pacing."
+    }
+  ],
+  "phrases": [
+    {
+      "pattern": "account for + 比例/原因",
+      "explanation": "占……比例，或解释某现象的主要成因。",
+      "example": "Short errands account for a large share of local car trips."
+    },
+    {
+      "pattern": "mask A with B",
+      "explanation": "用柔和或自然的 B 去掩盖/弱化刺耳的 A。",
+      "example": "Background music can mask faint hallway chatter in an office."
+    },
+    {
+      "pattern": "less about A than B",
+      "explanation": "与其说是关于 A，不如说是关于 B，用于纠偏常见认知。",
+      "example": "Good hospitality is less about elaborate decor than attentive pacing."
+    },
+    {
+      "pattern": "preserve room for + 名词",
+      "explanation": "为……留出空间或余地。",
+      "example": "Schedules should preserve room for unhurried recovery."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "现在分词短语作伴随/补充说明",
+      "quote": "...noting that a lively café terrace feels very different from a highway overpass.",
+      "analysis": "noting 引出研究者的观察结论，逻辑主语为前文 public-health researchers。"
+    },
+    {
+      "title": "Where 引导地点状语从句",
+      "quote": "Where cities replace rough pavement with quieter surfaces..., background stress drops noticeably.",
+      "analysis": "where 在此表“在……的地方/情境下”，连接条件与结果。"
+    },
+    {
+      "title": "平行名词短语列举声景元素",
+      "quote": "...wind through mature trees, water from a low fountain, or distant footsteps...",
+      "analysis": "破折号后用三个简短意象并列，节奏与段落主题呼应。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What distinction do public-health researchers make in the first paragraph?",
+      "options": [
+        "They argue that all sounds above fifty decibels should be banned.",
+        "They separate unwanted noise from healthy soundscapes with different social meanings.",
+        "They claim highway overpasses are quieter than café terraces.",
+        "They measure urban density using only indoor recordings."
+      ],
+      "answer": 1,
+      "explanation": "第一段第二句指出研究者区分了令人厌烦的喧嚣与健康的声景，故选 B。"
+    },
+    {
+      "question": "Which measure is NOT listed as a way to reduce traffic noise in residential areas?",
+      "options": [
+        "Replacing rough pavement with quieter surfaces.",
+        "Slowing delivery vans on residential streets.",
+        "Building underground subways beneath every courtyard.",
+        "Creating car-free courtyards."
+      ],
+      "answer": 2,
+      "explanation": "第二段第三句提到更换铺装、限制货车车速和开辟无车庭院，未提及在每个庭院下建地铁，故选 C。"
+    },
+    {
+      "question": "Why do acoustic designers introduce natural cues like wind or fountain water?",
+      "options": [
+        "To replace all street lighting after sunset.",
+        "To measure decibel levels more accurately.",
+        "To force pedestrians out of public plazas.",
+        "To mask harsh drones and give residents a sense of shelter."
+      ],
+      "answer": 3,
+      "explanation": "第三段末句说明用柔和熟悉的声音掩盖刺耳轰鸣以带来庇护感，故选 D。"
+    },
+    {
+      "question": "How does the final paragraph summarize effective sound policy?",
+      "options": [
+        "It focuses on curating proportions between efficiency and human scale rather than muting the city.",
+        "It requires halting all evening transit across central districts.",
+        "It treats silence as the only marker of a well-designed neighborhood.",
+        "It leaves street acoustics entirely to private landowners."
+      ],
+      "answer": 0,
+      "explanation": "第四段指出有效的声环境政策重在调配比例、兼顾效率与人的尺度，而非把城市静音，故选 A。"
+    }
+  ]
+}
